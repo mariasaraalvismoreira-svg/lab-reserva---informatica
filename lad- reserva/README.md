@@ -1,0 +1,1 @@
+Compreendi melhor o uso das tags e suas funções na estrutura do projeto. Esse conhecimento contribuirá para solucionar o problema de agendamentos de horários no laboratório. Para o desenvolvimento, foram utilizadas as linguagens HTML, CSS e JavaScript.
